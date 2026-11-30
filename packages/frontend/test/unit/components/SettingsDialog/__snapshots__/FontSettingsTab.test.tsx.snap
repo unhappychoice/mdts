@@ -243,7 +243,7 @@ exports[`FontSettingsTab should render correctly 1`] = `
       >
         <input
           aria-invalid="false"
-          class="MuiInputBase-input MuiOutlinedInput-input css-111x7or-MuiInputBase-input-MuiOutlinedInput-input"
+          class="MuiInputBase-input MuiOutlinedInput-input css-i7510r-MuiInputBase-input-MuiOutlinedInput-input"
           id="fontFamily"
           type="text"
         />
@@ -252,7 +252,7 @@ exports[`FontSettingsTab should render correctly 1`] = `
           class="MuiOutlinedInput-notchedOutline css-18p5xg2-MuiNotchedOutlined-root-MuiOutlinedInput-notchedOutline"
         >
           <legend
-            class="css-1nf2c5d-MuiNotchedOutlined-root"
+            class="css-s5whni-MuiNotchedOutlined-root"
           >
             <span
               aria-hidden="true"
@@ -376,7 +376,7 @@ exports[`FontSettingsTab should render correctly 1`] = `
       >
         <input
           aria-invalid="false"
-          class="MuiInputBase-input MuiOutlinedInput-input css-111x7or-MuiInputBase-input-MuiOutlinedInput-input"
+          class="MuiInputBase-input MuiOutlinedInput-input css-i7510r-MuiInputBase-input-MuiOutlinedInput-input"
           id="fontFamilyMonospace"
           type="text"
         />
@@ -385,7 +385,7 @@ exports[`FontSettingsTab should render correctly 1`] = `
           class="MuiOutlinedInput-notchedOutline css-18p5xg2-MuiNotchedOutlined-root-MuiOutlinedInput-notchedOutline"
         >
           <legend
-            class="css-1nf2c5d-MuiNotchedOutlined-root"
+            class="css-s5whni-MuiNotchedOutlined-root"
           >
             <span
               aria-hidden="true"

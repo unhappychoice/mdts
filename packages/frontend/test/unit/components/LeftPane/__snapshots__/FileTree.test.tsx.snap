@@ -78,11 +78,11 @@ exports[`FileTree renders correctly 1`] = `
       px="2"
     >
       <div
-        class="MuiInputBase-root MuiInputBase-colorPrimary css-pe16f2-MuiInputBase-root"
+        class="MuiInputBase-root MuiInputBase-colorPrimary css-1v3tqml-MuiInputBase-root"
       >
         <input
           aria-label="search files"
-          class="MuiInputBase-input css-e77w8q-MuiInputBase-input"
+          class="MuiInputBase-input css-f0wgj9-MuiInputBase-input"
           placeholder="Search files..."
           type="text"
           value=""
