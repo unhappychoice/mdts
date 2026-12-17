@@ -15,7 +15,8 @@ const MarkdownLink: React.FC<MarkdownLinkProps> = ({ href, children, selectedFil
       return href;
     }
     const baseUrl = selectedFilePath.substring(0, selectedFilePath.lastIndexOf('/') + 1);
-    return new URL(href, new URL(baseUrl, window.location.origin)).pathname;
+    const resolvedUrl = new URL(href, new URL(baseUrl, window.location.origin));
+    return `${resolvedUrl.pathname}${resolvedUrl.search}${resolvedUrl.hash}`;
   }, [selectedFilePath]);
 
   const handleClick = useCallback((e: React.MouseEvent<HTMLAnchorElement>) => {
