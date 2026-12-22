@@ -53,4 +53,42 @@ describe('MarkdownLink', () => {
     fireEvent.click(getByTestId('markdown-link'));
     expect(mockNavigate).toHaveBeenCalledWith('/current/another.md');
   });
+
+  it('should preserve hash fragment when resolving relative path', () => {
+    const { getByTestId } = render(
+      <BrowserRouter>
+        <MarkdownLink href="./guide.md#section-a" selectedFilePath="README.md">Section A</MarkdownLink>
+      </BrowserRouter>
+    );
+    const link = getByTestId('markdown-link');
+    expect(link).toHaveAttribute('href', '/guide.md#section-a');
+    fireEvent.click(link);
+    expect(mockNavigate).toHaveBeenCalledWith('/guide.md#section-a');
+  });
+
+  it('should preserve query string and hash fragment when resolving relative path', () => {
+    const { getByTestId } = render(
+      <BrowserRouter>
+        <MarkdownLink href="../another.md?tab=one#section-a" selectedFilePath="/current/dir/file.md">
+          Query and Fragment
+        </MarkdownLink>
+      </BrowserRouter>
+    );
+    const link = getByTestId('markdown-link');
+    expect(link).toHaveAttribute('href', '/current/another.md?tab=one#section-a');
+    fireEvent.click(link);
+    expect(mockNavigate).toHaveBeenCalledWith('/current/another.md?tab=one#section-a');
+  });
+
+  it('should preserve hash fragment on root-relative path', () => {
+    const { getByTestId } = render(
+      <BrowserRouter>
+        <MarkdownLink href="/guide.md#section-a" selectedFilePath="README.md">Root Relative</MarkdownLink>
+      </BrowserRouter>
+    );
+    const link = getByTestId('markdown-link');
+    expect(link).toHaveAttribute('href', '/guide.md#section-a');
+    fireEvent.click(link);
+    expect(mockNavigate).toHaveBeenCalledWith('/guide.md#section-a');
+  });
 });
